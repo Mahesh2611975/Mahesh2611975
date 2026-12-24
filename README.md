@@ -18,29 +18,25 @@ Python Backend Engineer | Generative AI | Machine Learning
 </div>
 
 ---
+## About Me
+
+I'm a Computer Science and Engineering student at **Sharnbasva University**, focused on building intelligent applications through Python backend engineering, Machine Learning, and Generative AI.
+
+I enjoy developing practical solutions that combine backend systems with AI technologies to solve real-world problems. My technical interests include:
+
+- **Backend Engineering:** Python, FastAPI, REST APIs, database design, and scalable application development.
+- **Generative AI:** Large Language Models (LLMs), prompt engineering, and LLM application development.
+- **RAG Engineering:** Document processing, embeddings, vector databases, semantic search, and Retrieval-Augmented Generation.
+- **AI Agents:** Exploring agentic workflows, tool calling, and intelligent application development.
+- **Machine Learning:** Predictive modelling, feature engineering, model evaluation, and data-driven solutions.
+
+Currently, I'm working on projects such as **FinAudit AI**, focused on financial reconciliation and intelligent investigation, and **DocuMind**, an evolving document-based knowledge assistant using RAG technologies.
+
+I believe in learning by building, understanding the engineering behind technologies, and developing applications that are practical, reliable, and scalable.
+
+**Career Focus:** Generative AI Engineering | AI/ML Engineering | Python Backend Development
 
 
-About Me
-
-I'm a Computer Science and Engineering undergraduate at Sharnbasva University, passionate about Python backend engineering, Artificial Intelligence, and Generative AI.
-
-My focus is on developing practical software solutions that combine reliable backend architectures with intelligent AI capabilities.
-
-I'm particularly interested in:
-
-Generative AI: Large Language Models (LLMs), prompt engineering, and LLM application development.
-
-Retrieval-Augmented Generation (RAG): Document processing, embeddings, vector databases, and knowledge-based AI systems.
-
-AI Agents: Exploring agentic workflows, tool calling, and multi-step AI applications.
-
-Machine Learning: Predictive modelling, model evaluation, and intelligent decision-making systems.
-
-Backend Engineering: Python, FastAPI, REST APIs, database design, and scalable application development.
-
-Currently, I'm strengthening my skills through hands-on projects involving financial intelligence, document-based AI systems, and machine learning-powered applications.
-
-Career Focus: Generative AI Engineering | AI/ML Engineering | Python Backend Development
 
 ---
 
