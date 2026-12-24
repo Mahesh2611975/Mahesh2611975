@@ -20,15 +20,27 @@ Python Backend Engineer | Generative AI | Machine Learning
 ---
 
 
-I'm a Computer Science and Engineering student passionate about building reliable backend systems and intelligent applications using Python, FastAPI, Django, and Generative AI.
+About Me
 
-My interests include API development, database design, Machine Learning, Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and AI agents. I enjoy transforming ideas into practical applications that solve real-world problems.
+I'm a Computer Science and Engineering undergraduate at Sharnbasva University, passionate about Python backend engineering, Artificial Intelligence, and Generative AI.
 
-Currently, I'm developing **FinAudit AI**, a financial reconciliation and discrepancy investigation application, while expanding my knowledge of backend engineering, AI workflows, and local LLM integration.
+My focus is on developing practical software solutions that combine reliable backend architectures with intelligent AI capabilities.
 
-I also work on projects involving resource management, machine learning-based microfinance, and privacy-focused financial data processing.
+I'm particularly interested in:
 
-My goal is to become a skilled backend and AI engineer by building practical projects, writing maintainable code, and continuously learning modern technologies.
+Generative AI: Large Language Models (LLMs), prompt engineering, and LLM application development.
+
+Retrieval-Augmented Generation (RAG): Document processing, embeddings, vector databases, and knowledge-based AI systems.
+
+AI Agents: Exploring agentic workflows, tool calling, and multi-step AI applications.
+
+Machine Learning: Predictive modelling, model evaluation, and intelligent decision-making systems.
+
+Backend Engineering: Python, FastAPI, REST APIs, database design, and scalable application development.
+
+Currently, I'm strengthening my skills through hands-on projects involving financial intelligence, document-based AI systems, and machine learning-powered applications.
+
+Career Focus: Generative AI Engineering | AI/ML Engineering | Python Backend Development
 
 ---
 
