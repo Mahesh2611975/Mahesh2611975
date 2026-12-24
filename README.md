@@ -1,19 +1,14 @@
-<div align="center">
+ <div align="center">
 
-# Mahesh Yadav
+Hi, I'm Mahesh Yadav 👋
 
-Python Backend Engineering • Generative AI • Machine Learning
+Python Backend Engineer | Generative AI | Machine Learning
+
+Building practical AI-powered applications, intelligent backend systems, and LLM-based solutions.
 
 
-<a href="https://github.com/Mahesh2611975">
-  <img src="https://img.shields.io/badge/GitHub-Mahesh2611975-181717?style=flat-square&logo=github" alt="GitHub"/>
-</a>
-<a href="https://mahesh2611975.github.io/Portpolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="mailto:my0254620@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+
+
 
 </div>
 
