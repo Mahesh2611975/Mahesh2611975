@@ -1,182 +1,146 @@
- <div align="center">
+<div align="center">
 
-# Hi, I'm Mahesh Yadav 👋
+# Mahesh Yadav
 
-### Python Backend Engineer | Generative AI | Machine Learning
+Python Backend Engineering • Generative AI • Machine Learning
 
-Building practical AI-powered applications, intelligent backend systems, and LLM-based solutions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mahesh2611975-181717?style=for-the-badge&logo=github)](https://github.com/Mahesh2611975)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome)](https://mahesh2611975.github.io/Portpolio/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:my0254620@gmail.com)
+<a href="https://github.com/Mahesh2611975">
+  <img src="https://img.shields.io/badge/GitHub-Mahesh2611975-181717?style=flat-square&logo=github" alt="GitHub"/>
+</a>
+<a href="https://mahesh2611975.github.io/Portpolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:my0254620@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
 
-I'm a Computer Science and Engineering undergraduate at **Sharnbasva University**, passionate about Python backend engineering, Artificial Intelligence, and Generative AI.
+I'm a Computer Science and Engineering student passionate about building reliable backend systems and intelligent applications using Python, FastAPI, Django, and Generative AI.
 
-My focus is on developing practical software solutions that combine reliable backend architectures with intelligent AI capabilities.
+My interests include API development, database design, Machine Learning, Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and AI agents. I enjoy transforming ideas into practical applications that solve real-world problems.
 
-I'm particularly interested in:
+Currently, I'm developing **FinAudit AI**, a financial reconciliation and discrepancy investigation application, while expanding my knowledge of backend engineering, AI workflows, and local LLM integration.
 
-- **Generative AI:** Large Language Models (LLMs), prompt engineering, and LLM application development.
-- **Retrieval-Augmented Generation (RAG):** Document processing, embeddings, vector databases, and knowledge-based AI systems.
-- **AI Agents:** Exploring agentic workflows, tool calling, and multi-step AI applications.
-- **Machine Learning:** Predictive modelling, model evaluation, and intelligent decision-making systems.
-- **Backend Engineering:** Python, FastAPI, REST APIs, database design, and scalable application development.
+I also work on projects involving resource management, machine learning-based microfinance, and privacy-focused financial data processing.
 
-Currently, I'm strengthening my skills through hands-on projects involving financial intelligence, document-based AI systems, and machine learning-powered applications.
-
-**Career Focus:** Generative AI Engineering | AI/ML Engineering | Python Backend Development
+My goal is to become a skilled backend and AI engineer by building practical projects, writing maintainable code, and continuously learning modern technologies.
 
 ---
 
-## Featured Projects
-
-### 1. FinAudit AI – Financial Reconciliation & Investigation System
-
-**Tech Stack:** Python | FastAPI | React | SQLite | LLM Integration
-
-An AI-powered financial investigation application designed to identify transaction discrepancies and assist financial audit workflows.
-
-- Developed backend APIs for financial reconciliation and investigation.
-- Implemented transaction discrepancy detection and findings management.
-- Integrated LLM-based explanations to make financial findings easier to understand.
-- Designed a structured workflow for reviewing and investigating potential financial anomalies.
-
-[View Repository](https://github.com/Mahesh2611975/FinAudit-AI)
-
-### 2. CredoLocal – Microfinance & Automated Loan Approval Platform
-
-**Tech Stack:** Python | FastAPI | LightGBM | Isolation Forest | PostgreSQL
-
-A machine learning-powered microfinance platform designed to support loan assessment and lender matching.
-
-- Developed asynchronous backend APIs for loan application workflows.
-- Integrated machine learning models for credit risk assessment and anomaly detection.
-- Implemented JWT-based authentication.
-- Designed EMI calculations and lender matching functionality.
-- Explored blockchain integration for transaction-related records.
-
-[View Repository](https://github.com/Mahesh2611975/CredoLocal)
-
-### 3. DocuMind – Enterprise Knowledge Assistant
-
-**Tech Stack:** Python | FastAPI | LangChain | LangGraph | Ollama | ChromaDB | React
-
-An ongoing project focused on building a document-based knowledge assistant using Retrieval-Augmented Generation.
-
-Planned development includes:
-
-- PDF ingestion and document text extraction.
-- Document processing and intelligent chunking.
-- Embedding generation and vector database integration.
-- Semantic search and context retrieval.
-- LLM-powered question answering.
-- Agentic workflows for knowledge retrieval.
-
-**Current Development:** PDF upload, validation, and text extraction.
-
----
-
-## Technical Skills
-
-### Programming & Backend Engineering
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Generative AI & LLM Engineering
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-146C94?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLM_Integration-6741D9?style=flat-square)
-
-### Machine Learning & Data Science
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-### Databases & Development Tools
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
----
-
-## Currently Learning & Exploring
-
-I'm continuously improving my engineering skills, with a particular focus on:
-
-- Building end-to-end RAG pipelines.
-- Vector databases and semantic retrieval.
-- LangChain and LangGraph workflows.
-- LLM integration and local model deployment.
-- AI agents, function calling, and tool integration.
-- Deep Learning and neural network fundamentals.
-- Production-ready APIs, testing, and deployment.
-
----
-
-## GitHub Statistics
+## Technologies I Work With
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mahesh2611975&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahesh2611975&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<br/>
-
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mahesh2611975&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Backend Engineering</h4>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask&theme=dark" alt="Python backend technologies"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Databases & Data</h4>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite&theme=dark" alt="Database technologies"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Generative AI & Agentic AI</h4>
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45" alt="Python"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="45" alt="LangChain"/>
+      &nbsp;
+      <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/langgraph.png" height="45" alt="LangGraph"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="45" alt="Ollama"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/LLMs-Exploring-412991?style=flat-square" alt="Large Language Models"/>
+      &nbsp;
+      <img src="https://img.shields.io/badge/AI_Agents-Learning-0B7285?style=flat-square" alt="AI agents"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Machine Learning & RAG</h4>
+      <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="45" alt="Scikit-learn"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="45" alt="Hugging Face"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-146C94?style=flat-square" alt="RAG"/>
+      &nbsp;
+      <img src="https://img.shields.io/badge/LLM_Integration-Exploring-6C3483?style=flat-square" alt="LLM integration"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Web Development</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark" alt="Web development technologies"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Developer Tools & Infrastructure</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman&theme=dark" alt="Developer tools"/>
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## Education
+ 
 
-**Bachelor of Technology – Computer Science and Engineering**
 
-Sharnbasva University | Expected Graduation: 2027
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mahesh2611975&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<a href="https://github.com/Mahesh2611975?tab=overview">
+  <img src="https://img.shields.io/badge/View_Contribution_History-181717?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history"/>
+</a>
+
+<a href="https://github.com/Mahesh2611975?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_Projects-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
+</a>
+
+</div>
 
 ---
 
 ## Let's Connect
 
-I'm interested in connecting with developers, AI engineers, and teams working on Generative AI, Machine Learning, and backend engineering.
+<div align="center">
 
-- GitHub: [Mahesh2611975](https://github.com/Mahesh2611975)
-- Portfolio: [Visit My Portfolio](https://mahesh2611975.github.io/Portpolio/)
-- Email: [my0254620@gmail.com](mailto:my0254620@gmail.com)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/mahesh-yadav/)
+<a href="https://github.com/Mahesh2611975">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="50" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:my0254620@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="50" alt="Email"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://mahesh2611975.github.io/Portpolio/">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="50" alt="Portfolio"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/mahesh_yadav_2611">
+  <img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="50" alt="Instagram"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### Building intelligent applications through practical engineering.
+### Building reliable backends. Exploring intelligent AI.
 
-**Learn Continuously • Build Consistently • Engineer Intelligently**
+*Learn continuously. Build practically. Solve real-world problems.*
 
 </div>
